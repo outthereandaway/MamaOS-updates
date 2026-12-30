@@ -1,9 +1,9 @@
 {
-  "release": 4,
+  "release": 5,
   "version": "1.2",
-  "size": 2393088,
-  "sha256": "172d78247ddae20f70d84c62ae15fd4a316781188997d0f2228ec57fd1bc713d",
-  "file": "firmware/mamaos-1.2-r4.bin",
-  "commit": "d6e83a7",
+  "size": 2395536,
+  "sha256": "dc80a80abc7ff89a3c9f09dc06b8d2fdbcdccea9d6cbb06df6503436af72f9c3",
+  "file": "firmware/mamaos-1.2-r5.bin",
+  "commit": "3871967",
   "published": "2026-12-30"
 }
